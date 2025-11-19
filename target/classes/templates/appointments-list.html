@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Appointments List</title>
+</head>
+<body>
+
+<h1>All Appointments</h1>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th><th>Time</th><th>Notes</th><th>Patient</th><th>Doctor</th>
+    </tr>
+
+    <tr th:each="a : ${appointments}">
+        <td th:text="${a.id}"></td>
+        <td th:text="${a.appointmentTime}"></td>
+        <td th:text="${a.notes}"></td>
+        
+        <td th:text="${a.patient.name}"></td>
+        <td th:text="${a.doctor.name}"></td>
+    </tr>
+</table>
+
+<br><br>
+<a href="/">Back to Home</a>
+
+</body>
+</html>

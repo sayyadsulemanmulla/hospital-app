@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patients List</title>
+</head>
+<body>
+
+<h1>All Patients</h1>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th><th>Name</th><th>Phone</th><th>Email</th>
+    </tr>
+
+    <tr th:each="p : ${patients}">
+        <td th:text="${p.id}"></td>
+        <td th:text="${p.name}"></td>
+        <td th:text="${p.phone}"></td>
+        <td th:text="${p.email}"></td>
+    </tr>
+</table>
+
+<br><br>
+<a href="/">Back to Home</a>
+
+</body>
+</html>
